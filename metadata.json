@@ -1,0 +1,5 @@
+{
+  "name": "Campus Lost & Found",
+  "description": "A web application for students and staff to report and find lost or found items on campus. Users can submit detailed reports, upload images, and browse existing listings with search and filter functionality.",
+  "requestFramePermissions": []
+}
